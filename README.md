@@ -1,0 +1,2 @@
+# stud
+student information system
